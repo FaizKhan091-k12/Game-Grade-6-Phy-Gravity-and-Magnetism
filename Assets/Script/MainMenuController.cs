@@ -19,7 +19,10 @@ public class MainMenuController : MonoBehaviour
     [SerializeField] private TextMeshProUGUI soundText;
         [SerializeField] private Transform soundOn1;
         [SerializeField] private Transform soundOff1;
-        [SerializeField] private TextMeshProUGUI soundText1;
+    [SerializeField] private Transform soundOn2;
+    [SerializeField] private Transform soundOff2;
+    [SerializeField] private TextMeshProUGUI soundText1;
+    [SerializeField] private TextMeshProUGUI soundText2;
 
     [Header("Mission Intro")]
     [SerializeField] private ProceduralImage black_Screen;
@@ -105,7 +108,10 @@ across different planets.";
             soundText.text = "Sound OFF";  
             soundOff1.DOScale(Vector3.one, 0.25f).SetEase(Ease.OutBack);
             soundOn1.DOScale(Vector3.zero, 0.25f).SetEase(Ease.InBack);
+            soundOff2.DOScale(Vector3.one, 0.25f).SetEase(Ease.OutBack);
+            soundOn2.DOScale(Vector3.zero, 0.25f).SetEase(Ease.InBack);
             soundText1.text = "Sound OFF";
+            soundText2.text = "Sound OFF";
             deepSpaceBG.volume = 0;
         }
         else
@@ -115,7 +121,10 @@ across different planets.";
             soundText.text = "Sound ON";
             soundOn1.DOScale(Vector3.one, 0.25f).SetEase(Ease.OutBack);
             soundOff1.DOScale(Vector3.zero, 0.25f).SetEase(Ease.InBack);
+            soundOff2.DOScale(Vector3.zero, 0.25f).SetEase(Ease.OutBack);
+            soundOn2.DOScale(Vector3.one, 0.25f).SetEase(Ease.InBack);
             soundText1.text = "Sound ON";
+            soundText2.text = "Sound ON";
             deepSpaceBG.volume = 1;
         }
     }

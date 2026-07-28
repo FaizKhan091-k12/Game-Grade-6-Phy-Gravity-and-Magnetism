@@ -63,6 +63,8 @@ public class JumpAnimationController : MonoBehaviour
     [SerializeField]
     private PlanetJumpData[] jumpDatas;
     private PlanetType currentPlanet;
+    [SerializeField] AudioSource jump;
+    [SerializeField] AudioClip jumpClip;
     PlanetJumpData GetData(PlanetType planet)
     {
         foreach(var d in jumpDatas)
@@ -77,7 +79,10 @@ public class JumpAnimationController : MonoBehaviour
     {
         anim.Play(idle);
     }
-
+    public  void JumpClip()
+    {
+        jump.PlayOneShot(jumpClip);
+    }
     public void PlayJump(PlanetType planet)
     {
         if (isJumping)

@@ -16590,6 +16590,7 @@ Transform:
   - {fileID: 910041460}
   - {fileID: 912994569}
   - {fileID: 1692260143}
+  - {fileID: 172365465}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &128581004
@@ -22407,6 +22408,135 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 170150662}
   m_CullTransparentMesh: 1
+--- !u!1 &172365464
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 172365465}
+  - component: {fileID: 172365466}
+  m_Layer: 0
+  m_Name: Jump Clip
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &172365465
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 172365464}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 121266454}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!82 &172365466
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 172365464}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 8300000, guid: 982c7d6512cc1c9489ae087b296977a4, type: 3}
+  m_PlayOnAwake: 0
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &173798203
 GameObject:
   m_ObjectHideFlags: 0
@@ -28876,7 +29006,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
-  m_AdditionalShaderChannelsFlag: 7
+  m_AdditionalShaderChannelsFlag: 31
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
   m_SortingOrder: 0
@@ -29380,7 +29510,10 @@ MonoBehaviour:
   soundText: {fileID: 802510216}
   soundOn1: {fileID: 1749832358}
   soundOff1: {fileID: 2000144706}
+  soundOn2: {fileID: 842581431}
+  soundOff2: {fileID: 1978677133}
   soundText1: {fileID: 1997545195}
+  soundText2: {fileID: 527460356}
   black_Screen: {fileID: 456360064}
   mission_Screen: {fileID: 1044038525}
   missionBlack_Strip: {fileID: 773643399}
@@ -29389,12 +29522,8 @@ MonoBehaviour:
   objective: {fileID: 1617685671}
   objectiveText: {fileID: 703932597}
   continue_Btn: {fileID: 1983230892}
-  missionObjective: 'Study how gravity changes
-
-    astronaut movement
-
-    across
-    different planets.'
+  missionObjective: Study how gravity changes astronaut movement across planets and
+    complete the observation log.
   typingSpeed: 0.08
   deepSpaceBG: {fileID: 1536059554}
   typingAudioSource: {fileID: 2032924670}
@@ -34656,7 +34785,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: -90, z: 0}
   m_AnchorMin: {x: 1, y: 0.5}
   m_AnchorMax: {x: 1, y: 0.5}
-  m_AnchoredPosition: {x: -2, y: 110}
+  m_AnchoredPosition: {x: -2, y: 92}
   m_SizeDelta: {x: 497.8, y: 648}
   m_Pivot: {x: 1, y: 0.5}
 --- !u!114 &349873893
@@ -65744,6 +65873,8 @@ MonoBehaviour:
   - {fileID: 11400000, guid: fa0916413115b894e95c67a1f501ecd8, type: 2}
   - {fileID: 11400000, guid: 42998908fc132324593c1efadab13f14, type: 2}
   - {fileID: 11400000, guid: bf4d9511dd2836740a560956d2192478, type: 2}
+  jump: {fileID: 0}
+  jumpClip: {fileID: 0}
 --- !u!1 &912994568
 GameObject:
   m_ObjectHideFlags: 0
@@ -72612,7 +72743,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0, y: 309}
+  m_AnchoredPosition: {x: 0, y: 309}
   m_SizeDelta: {x: 1463.5, y: 604.4}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1044038524
@@ -73115,7 +73246,7 @@ MonoBehaviour:
   hoverScale: 1.08
   hoverDuration: 0.12
   useUnscaledTime: 1
-  clickScale: 1.15
+  clickScale: 1.25
   clickDuration: 0.18
   clickAlwaysPlays: 0
   enableIdlePulse: 1
@@ -73251,7 +73382,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Click on any planet to explore. Use arrow to navigate different planets.
+  m_text: Click on any planet to explore. Use cursor to navigate different planets.
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
@@ -108289,6 +108420,8 @@ MonoBehaviour:
   - {fileID: 11400000, guid: fa0916413115b894e95c67a1f501ecd8, type: 2}
   - {fileID: 11400000, guid: 42998908fc132324593c1efadab13f14, type: 2}
   - {fileID: 11400000, guid: bf4d9511dd2836740a560956d2192478, type: 2}
+  jump: {fileID: 172365466}
+  jumpClip: {fileID: 8300000, guid: 982c7d6512cc1c9489ae087b296977a4, type: 3}
 --- !u!1 &1497158399
 GameObject:
   m_ObjectHideFlags: 0
@@ -115830,7 +115963,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 159.84991, y: 311.85004}
+  m_AnchoredPosition: {x: 159.84985, y: 311.85004}
   m_SizeDelta: {x: 371.69995, y: 371.69995}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1673687727
@@ -115901,7 +116034,7 @@ MonoBehaviour:
   hoverScale: 1.08
   hoverDuration: 0.12
   useUnscaledTime: 1
-  clickScale: 1.15
+  clickScale: 1.25
   clickDuration: 0.18
   clickAlwaysPlays: 0
   enableIdlePulse: 1
@@ -137169,7 +137302,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0, y: -700}
+  m_AnchoredPosition: {x: 0, y: -700}
   m_SizeDelta: {x: 622.5, y: 145.4}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1983230893
