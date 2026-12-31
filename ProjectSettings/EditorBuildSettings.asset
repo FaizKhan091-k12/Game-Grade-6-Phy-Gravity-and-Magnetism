@@ -6,8 +6,8 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/SoalrSystem.unity
-    guid: 3411daf800bc09649af403b87d6a1987
+    path: Assets/EightGravities/Scenes/EightGravities.unity
+    guid: ee823c94d9785954dab84f972c86d2d0
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   m_UseUCBPForAssetBundles: 0
